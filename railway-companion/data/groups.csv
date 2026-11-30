@@ -1,0 +1,9 @@
+group,visit_min,keyword_priority,keywords
+Culture & Museums,75,2,museum|gallery|exhibit|planetarium|library|theatre|theater|\bart\b|arts
+Landmarks & Sightseeing,25,,
+Parks & Nature,40,5,park|garden|nature|wildlife|woodland|green space|meadow|botanic|zoo|animals
+Entertainment & Activities,75,4,\bvr\b|escape|adventure|illusion|resort|theme|fun|games|kids|tour of|chocolat
+Shopping & Markets,45,3,market|shopping|mall|arcade shops
+Food & Nightlife,60,,
+Religious Sites,30,1,church|cathedral|abbey|minster|chapel|mosque|temple
+Other,20,,

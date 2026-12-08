@@ -12,7 +12,13 @@ Final project for **DEPI (Professional Data Analyst Track)**.
   - `Weather.csv`
   - `uk_stations_nearby_places.csv`
 - `Dashboard/` — Power BI report file (`Rail_Intelligence_Dashboard.pbix`).
-- `Documentation/` — Project documentation deliverables (`Railway_Intelligence_Phase1_Deliverables_1-3.pdf` and `Railway_Intelligence_Phase2(System Analysis & Design).pdf`).
+- `Documentation/` — Project documentation, full reports, visual infographics, and phase deliverables:
+  - `Railway_Intelligence_Full_Project_Documentation.pdf`
+  - `Railway_Intelligence_Full_Project_Documentation_Arabic.pdf`
+  - `Railway_Intelligence_Infographic.png`
+  - `Railway_Intelligence_Infographic.svg`
+  - `Railway_Intelligence_Phase1_Deliverables_1-3.pdf`
+  - `Railway_Intelligence_Phase2(System Analysis & Design).pdf`
 - `Python_Scripts/` — Automated data enrichment and extraction scripts:
   - `fetch_stations_open_meteo.py` — Fetches station coordinates via the Open-Meteo Geocoding API, exports `Stations.csv`, and loads SQL Server (`Railway_UK` with CSV fallback).
   - `fetch_weather_open_meteo.py` — Fetches historical daily weather data via the Open-Meteo Archive API, exports `Weather.csv`, and loads SQL Server.
